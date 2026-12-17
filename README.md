@@ -1,13 +1,14 @@
-<h1 align="center">Hi, I'm Sergio</h1>
+<h1 align="center">Hi, I'm Sergio 👋</h1>
 
-About Me:
-- 🔭 I usually work mostly with Java/Kotlin or C++. But I also have experience working with data using Python.
+**Software Engineer** graduated from Universidad Politécnica de Madrid, focused on **backend development, data engineering, cloud, and system design**.
 
-- 🌱 I like implementing the DevOps culture and have a strong interest in Cloud adoption.
+I specialize in building scalable and maintainable architectures (certified in **TDD, Hexagonal Architecture, CI/CD, Cloud, and Apache Airflow 3**), combining high-performance software with data solutions and Machine Learning.
 
-- 📫 How to reach me: **sergio.rubio.dis@gmail.com**
-
-- ⚡ What I like to do: **I am also a passionate about competitive inline skating ...and coding of course**
+- ⚙️ **Backend & Systems:** Java (Spring Boot), Python (FastAPI), microservices, Docker, and designing systems from scratch.
+- 📊 **Data & ML:** Pipelines with Apache Airflow, dbt, Spark, SQL, and predictive models using XGBoost and scikit-learn.
+- 💼 **Recent Experience:** Software Engineer at **Next Digital** across multiple teams, and former Software Engineering Intern at **Accenture**.
+- 🏆 **Highlights:** Top honors (*Matrícula de Honor*) for my thesis (*Polen Predictor*), and podium finishes at **BEST Madrid (2nd place, Roche challenge)** and **Next Digital (3rd place)** hackathons.
+- 📫 **Contact:** [sergio.rubio.roller@gmail.com](mailto:sergio.rubio.roller@gmail.com) | [LinkedIn](https://www.linkedin.com/in/sergio-rubio-triguero-2822a1312)
 
 
 <h1></h1>
